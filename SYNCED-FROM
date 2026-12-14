@@ -1,5 +1,5 @@
 upstream: https://github.com/anthropics/claude-plugins-public.git
 subdir: plugins/frontend-design
-commit: c976f697a0dd0ea98e9836908c6954f490674239
+commit: 5d3e5a8b03bcf2b1bcac9e814d85779788f2871a
 upstream_version: 1.1.1
-synced_at: 2026-12-11T19:54:15Z
+synced_at: 2026-12-14T19:45:15Z
